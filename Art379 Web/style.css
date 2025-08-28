@@ -1,0 +1,25 @@
+h1 {color:#9100ff; font-size:80px; font-family:Impact, Haettenschweiler ;}
+h2 {color:crimson}
+    p {color: chartreuse}
+body {background-color: darkkhaki}
+
+.div1  {
+    background-color: darkslategray;
+    width: 50%; /* this a response to browser */
+    height: 200px;
+    margin: 25px;
+    padding: 10px;
+      border-top: 1px dashed black;
+    border-radius: 15px; 
+}
+
+.div2  {
+    background-color: #434f2f;
+    width: 200px;
+    height: 200px;
+    margin: 25px;
+    padding: 10px;
+    border-top: 10px solid black;
+    border-left: 10px solid black;
+    border-radius: 25px;
+}
